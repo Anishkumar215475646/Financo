@@ -15,5 +15,9 @@ this command install the attached dependencies
 4. After that you can run this on any emulator or attach your phone using usb debugging and run this app on your device.
 
 
+
+## All the screen file is in the lib folder.
+
+
 # If you face any error or will have any suggestion please email me at
   esamverma@gmail.com
